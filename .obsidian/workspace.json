@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Notes/Game Dev/Unity 3D Assets from AI Generation.md",
+                "file": "Notes/Obsidian/Git Sync Plugin.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Unity 3D Assets from AI Generation"
+              "title": "Git Sync Plugin"
             }
           }
         ]
@@ -186,9 +186,11 @@
   },
   "active": "41ef2617458c1263",
   "lastOpenFiles": [
+    "Notes/Game Dev/Unity 3D Assets from AI Generation.md",
+    "Notes/Obsidian/Git Sync Plugin.md",
+    "Notes/Obsidian",
     "Knowledge Architecture.md",
     "Tasks.md",
-    "Notes/Game Dev/Unity 3D Assets from AI Generation.md",
     "Notes/29.Ιουλίου.2026/start.md",
     "Notes/Game Dev",
     "Notes",
