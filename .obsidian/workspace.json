@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Notes/Obsidian/Git Sync Plugin.md",
+                "file": "Notes/CI CD/Mobile/Unified Mobile CI CD Pipeline.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Git Sync Plugin"
+              "title": "Unified Mobile CI CD Pipeline"
             }
           }
         ]
@@ -41,7 +41,9 @@
               "type": "file-explorer",
               "state": {
                 "sortOrder": "alphabetical",
-                "autoReveal": false
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
               },
               "icon": "lucide-folder-closed",
               "title": "Files"
@@ -78,7 +80,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 314.5
   },
   "right": {
     "id": "0681bcca2cee624b",
@@ -186,8 +188,12 @@
   },
   "active": "41ef2617458c1263",
   "lastOpenFiles": [
+    "Notes/CI CD/Mobile/Maestro E2E screenshots → GitHub issue attachments.md",
+    "Notes/CI CD/Mobile/Unified Mobile CI CD Pipeline.md",
     "Notes/Game Dev/Unity 3D Assets from AI Generation.md",
     "Notes/Obsidian/Git Sync Plugin.md",
+    "Notes/CI CD/Mobile",
+    "Notes/CI CD",
     "Notes/Obsidian",
     "Knowledge Architecture.md",
     "Tasks.md",
